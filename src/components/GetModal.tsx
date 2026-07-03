@@ -12,7 +12,7 @@ export const GetModal = ({ users,  handleClose }: IModal) => {
 
     useEffect(() => {
         if (users) {
-            form.setFieldsValue(users)
+            form.setFieldsValue(users) // Автоматически заполняет поля формы данными юзера!
         } else {
             form.resetFields()
         }

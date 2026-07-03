@@ -48,10 +48,10 @@ export const App = () => {
 
 
   const handleOpen = (users: IUser) => {
-    setVisible(users)
+    setVisible(users)  // Записывает выбранного юзера в стейт visible
   }
   const handleClose = () => {
-    setVisible(null)
+    setVisible(null)  // Сбрасываем выбранного юзера обратно в null
   }
 
   if (isLoading) {
@@ -72,7 +72,7 @@ export const App = () => {
       <GetTable users={users} handleOpen={handleOpen} />
       <Modal
       footer={null}
-      open={!!visible}
+      open={!!visible} // Двойное отрицание превращает объект в true, а null в false
       onCancel={handleClose}       
       >
         <GetModal users={visible} handleClose={handleClose} />
@@ -81,3 +81,5 @@ export const App = () => {
     </Layout>
   )
 } 
+
+// user={visible}  передаем данные выбранного юзера внутрь нашей формы в модалке.
