@@ -21,9 +21,7 @@ export const App = () => {
   const [error, setError] = useState<string>('')
   const [visible, setVisible] = useState<IUser | null>(null)
 
-  useEffect(() => {
-    const fetchUsers = async () => {
-
+  const fetchUsers = async () => {
       setIsLoading(true)
       setError('')
 
@@ -42,8 +40,9 @@ export const App = () => {
       }
     }, 1000)
   }
-    fetchUsers()
 
+  useEffect(() => {
+    fetchUsers()
   }, [])
 
 
