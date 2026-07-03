@@ -10,13 +10,18 @@ export const GetModal = ({ users,  handleClose }: IModal) => {
 
     const [form] = Form.useForm()
 
-    useEffect(() => {
+    const updataForm = () => {
+        if (!users) return
+
         if (users) {
             form.setFieldsValue(users) // Автоматически заполняет поля формы данными юзера!
         } else {
             form.resetFields()
         }
+    }
 
+    useEffect(() => {
+        updataForm()
     }, [users, form] )
     
     return (
@@ -55,7 +60,6 @@ export const GetModal = ({ users,  handleClose }: IModal) => {
             <Form.Item>
                 <Button
                 type="primary"
-                htmlType="submit"
                 onClick={handleClose}
                 >Close</Button>
             </Form.Item>
