@@ -46,8 +46,8 @@ export const App = () => {
   }, [])
 
 
-  const handleOpen = (users: IUser) => {
-    setVisible(users)  // Записывает выбранного юзера в стейт visible
+  const handleOpen = (selectedUser: IUser) => {
+    setVisible(selectedUser)  // Записывает выбранного юзера в стейт visible
   }
   const handleClose = () => {
     setVisible(null)  // Сбрасываем выбранного юзера обратно в null

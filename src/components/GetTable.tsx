@@ -3,7 +3,7 @@ import type { IUser } from "../App"
 
 export interface ITable {
     users: IUser[] | null,
-    handleOpen: (users: IUser) => void
+    handleOpen: (selectedUser: IUser) => void
 }
 
 export const GetTable = ({ users, handleOpen }: ITable) => {
