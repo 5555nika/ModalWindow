@@ -2,6 +2,9 @@
 
 A React application demonstrating asynchronous data fetching and modal window management.
 
+
+🚀  [Посмотреть проект вживую (Live Demo)](https://5555nika.github.io/ModalWindow/) 
+
 ## Features
 
 - Data Fetching: Retrieves a user list via fetch witch a simulated network delay.
