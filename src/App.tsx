@@ -27,7 +27,7 @@ export const App = () => {
 
       setTimeout(async () => {
         try {
-        const response = await fetch('/user.json')
+        const response = await fetch('./user.json')
         if (!response.ok) {
           throw new Error(response.statusText)         
         }
