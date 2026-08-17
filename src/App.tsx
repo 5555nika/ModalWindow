@@ -70,6 +70,8 @@ export const App = () => {
     <Layout>
       <GetTable users={users} handleOpen={handleOpen} />
       <Modal
+      transitionName=""
+      maskTransitionName=""
       footer={null}
       open={!!visible} // Двойное отрицание превращает объект в true, а null в false
       onCancel={handleClose}       
