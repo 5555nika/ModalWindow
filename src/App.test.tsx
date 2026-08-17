@@ -53,7 +53,7 @@ describe('Modal', () => {
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
 
     // 2. Ждем появления ссылки открытия "Close Modal" в таблице
-    const openBtn = await screen.findByText('Close Modal', {}, { timeout: 3000 })
+    const openBtn = await screen.findByText('Open Modal', {}, { timeout: 3000 })
     await user.click(openBtn)
 
     // 3. Ждем открытия модального диалога и появления предзаполненного поля с email
