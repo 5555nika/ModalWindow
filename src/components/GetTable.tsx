@@ -36,7 +36,7 @@ export const GetTable = ({ users, handleOpen }: ITable) => {
                 dataIndex: 'actions',
                 render: (_, record) => (
             // объект конкретного юзера из этой строки,прокиды.в open
-                    <a onClick={() => handleOpen(record)}>Close Modal</a>                   
+                    <a onClick={() => handleOpen(record)}>Open Modal</a>                   
                 ),
             },
         ]} 
